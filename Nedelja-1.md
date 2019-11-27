@@ -1,1 +1,2 @@
 Napravio sam osnovnih 9 stubova koji ce se podizati i osvetljenje. Planiram da sledece nedelje dodam tajmer gde ce se stubovi naizmenicno podizati i odredjenim pritiskom na dugme na tastaturi spustati.
+![](file:///home/korisnik/Desktop/slika1.png)
